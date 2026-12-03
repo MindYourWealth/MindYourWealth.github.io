@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B00NJ1OBYS",
+    "name": "Freeman Facial Love To Mask Variety Pack, 14-Piece (12 masks + headband + buffer)",
+    "price": "$6.82",
+    "was_price": "$18.59",
+    "image": "images/B00NJ1OBYS.jpg",
+    "ig_url": "https://www.instagram.com/reel/DgffXvAumwC/",
+    "ig_type": "reel",
+    "date": "2026-12-03"
+  },
+  {
     "asin": "B0DSLVB4FX",
     "name": "LANEIGE Glaze Craze Tinted Lip Serum, Peach Glaze, 0.42 oz",
     "price": "$16.50",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/Df2S4CBk8ZE/",
     "ig_type": "reel",
     "date": "2026-11-17"
-  },
-  {
-    "asin": "B0195I8XR4",
-    "name": "Neutrogena Makeup Remover Wipes, Fragrance-Free, 25 Ct (single pack)",
-    "price": "$5.67",
-    "was_price": "$7.59",
-    "image": "images/B0195I8XR4.jpg",
-    "ig_url": "https://www.instagram.com/reel/DfzuIlDE3kN/",
-    "ig_type": "reel",
-    "date": "2026-11-16"
   }
 ]
