@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0D896J17K",
+    "name": "tarte Maracuja Juicy Plumping Lip Oil (full size)",
+    "price": "$10",
+    "was_price": "$27",
+    "image": "images/B0D896J17K.jpg",
+    "ig_url": "https://www.instagram.com/reel/DgiEJxwz79Q/",
+    "ig_type": "reel",
+    "date": "2026-12-04"
+  },
+  {
     "asin": "B00NJ1OBYS",
     "name": "Freeman Facial Love To Mask Variety Pack, 14-Piece (12 masks + headband + buffer)",
     "price": "$6.82",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/Df43sYcjkdJ/",
     "ig_type": "reel",
     "date": "2026-11-18"
-  },
-  {
-    "asin": "B08PP48979",
-    "name": "COSORI Electric Kettle, No Plastic Contact With Water, Wide Mouth, Auto Shut Off, 1.7L, Borosilicate Glass, Black, 1500W",
-    "price": "$23.69",
-    "was_price": "$27.99",
-    "image": "images/B08PP48979.jpg",
-    "ig_url": "https://www.instagram.com/reel/Df2S4CBk8ZE/",
-    "ig_type": "reel",
-    "date": "2026-11-17"
   }
 ]
