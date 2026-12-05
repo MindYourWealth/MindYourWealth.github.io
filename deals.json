@@ -8856,19 +8856,6 @@
       "url": "https://www.amazon.com/dp/B002YX0GAA?tag=mindyourwealt-20"
     },
     {
-      "asin": "CORRECTION",
-      "name": "MINI THREAD 4-tweet \"3 cozy fall upgrades under $25\" thread LIVE (hook 2109059213527834731 -> 2109059664432480319 -> 210",
-      "price": null,
-      "list_price": null,
-      "code": null,
-      "deal_note": null,
-      "image": null,
-      "pinned": false,
-      "pin_url": null,
-      "date_added": "2026-10-10",
-      "url": "https://www.amazon.com/dp/CORRECTION?tag=mindyourwealt-20"
-    },
-    {
       "asin": "B0F62PGJSM",
       "name": "UGREEN 240W USB-C to USB-C Fast Charging Cable w/ Digital Display, 6.6 ft",
       "price": "$15.99",
@@ -9647,19 +9634,6 @@
       "pin_url": null,
       "date_added": "2026-10-12",
       "url": "https://www.amazon.com/dp/B0FNM6ZVVR?tag=mindyourwealt-20"
-    },
-    {
-      "asin": "GEARWRENCH",
-      "name": "MINI THREAD 4-tweet \"monday morning deals that actually made me stop scrolling \ud83e\uddf5\" LIVE (hook 2109594154455982312 -> 2109",
-      "price": null,
-      "list_price": null,
-      "code": null,
-      "deal_note": null,
-      "image": null,
-      "pinned": false,
-      "pin_url": null,
-      "date_added": "2026-10-12",
-      "url": "https://www.amazon.com/dp/GEARWRENCH?tag=mindyourwealt-20"
     },
     {
       "asin": "B08V66R53W",
@@ -20790,19 +20764,6 @@
       "url": "https://www.amazon.com/dp/B07DTQSYMS?tag=mindyourwealt-20"
     },
     {
-      "asin": "0593196791",
-      "name": "B07XHPY28C B0CP67QWLY B000WGDJFU B0198TV3FE B00L1GHHV2 (gate CLEAR + family CLEAR unused bench backups - Would You Rathe",
-      "price": "$4.99",
-      "list_price": "$9.99",
-      "code": null,
-      "deal_note": null,
-      "image": "images/0593196791.jpg",
-      "pinned": false,
-      "pin_url": null,
-      "date_added": "unknown",
-      "url": "https://www.amazon.com/dp/0593196791?tag=mindyourwealt-20"
-    },
-    {
       "asin": "B07XHPY28C",
       "name": "Lavazza Gran Riserva Filtro Whole Bean Coffee Dark Roast 2.2LB Bag",
       "price": "$18",
@@ -31476,19 +31437,6 @@
       "url": "https://www.amazon.com/dp/B00A3NC8YK?tag=mindyourwealt-20"
     },
     {
-      "asin": "UNVERIFIED",
-      "name": ": Amazon DP walled with AI-agent refusal in browser.open and live-browser read, ASIN-exact search returned no DP match; ",
-      "price": null,
-      "list_price": null,
-      "code": null,
-      "deal_note": null,
-      "image": null,
-      "pinned": false,
-      "pin_url": null,
-      "date_added": "2026-12-04",
-      "url": "https://www.amazon.com/dp/UNVERIFIED?tag=mindyourwealt-20"
-    },
-    {
       "asin": "B0FBZB1JJS",
       "name": "Kellogg's Raisin Bran Crunch Breakfast Cereal, 24.5 oz (Pack of 2)",
       "price": "$8.11",
@@ -31565,6 +31513,19 @@
       "pin_url": null,
       "date_added": "2026-12-05",
       "url": "https://www.amazon.com/dp/B07ZK3V87N?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "0593196791",
+      "name": "Would You Rather? Made You Think! Edition book (Lindsey Daly)",
+      "price": "$4.99",
+      "list_price": "$9.99",
+      "code": null,
+      "deal_note": null,
+      "image": "images/0593196791.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-11-06",
+      "url": "https://www.amazon.com/dp/0593196791?tag=mindyourwealt-20"
     }
   ]
 }
