@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0BB3CVYQ2",
+    "name": "Seventh Generation Dishwasher Detergent Packs Free & Clear 45 count",
+    "price": "$14.89",
+    "was_price": "$18.54",
+    "image": "images/B0BB3CVYQ2.jpg",
+    "ig_url": "https://www.instagram.com/reel/Dgxg3BTOIAy/",
+    "ig_type": "reel",
+    "date": "2026-12-10"
+  },
+  {
     "asin": "B0D896J17K",
     "name": "tarte Maracuja Juicy Plumping Lip Oil (full size)",
     "price": "$10",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/Df7cVfhCS9V/",
     "ig_type": "reel",
     "date": "2026-11-19"
-  },
-  {
-    "asin": "B00ID13Z2S",
-    "name": "L'Oreal Paris Hair Care Advanced Hairstyle Boost It Volume Inject Mousse, 8.3 Ounce",
-    "price": "$3.97",
-    "was_price": "$7.99",
-    "image": "images/B00ID13Z2S.jpg",
-    "ig_url": "https://www.instagram.com/reel/Df43sYcjkdJ/",
-    "ig_type": "reel",
-    "date": "2026-11-18"
   }
 ]
