@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0CK9PT53B",
+    "name": "STANLEY Quencher H2.0 FlowState Tumbler 30 oz Frost",
+    "price": "$20",
+    "was_price": "$40",
+    "image": "images/B0CK9PT53B.jpg",
+    "ig_url": "https://www.instagram.com/reel/Dg2qdTFOXLt/",
+    "ig_type": "reel",
+    "date": "2026-12-12"
+  },
+  {
     "asin": "B0HMFLDWTT",
     "name": "Blink Mini 2K+ Plug-in Home & Pet Indoor Security Camera 2 cameras White",
     "price": "$19.99",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DgAl7IlDqrA/",
     "ig_type": "reel",
     "date": "2026-11-21"
-  },
-  {
-    "asin": "B0DR3XYYB5",
-    "name": "Hot Wheels Toy Car Track Set, Formula 1 Grand Prix Circuit Track Set with 3 1:64 Scale Die-Cast Toy Cars",
-    "price": "$17.49",
-    "was_price": null,
-    "image": "images/B0DR3XYYB5.jpg",
-    "ig_url": "https://www.instagram.com/reel/Df-BHMoic7a/",
-    "ig_type": "reel",
-    "date": "2026-11-20"
   }
 ]
