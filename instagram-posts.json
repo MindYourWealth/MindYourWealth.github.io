@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0BNKL2816",
+    "name": "Keurig Advent Calendar Variety Pack Single Serve K-Cup Pods 24 Count",
+    "price": "$19.95",
+    "was_price": "$32.95",
+    "image": "images/B0BNKL2816.jpg",
+    "ig_url": "https://www.instagram.com/reel/DhBHW5Ku2sD/",
+    "ig_type": "reel",
+    "date": "2026-12-16"
+  },
+  {
     "asin": "B092MXJFNS",
     "name": "Contigo Cortland Chill 2.0 24oz Insulated Stainless Steel Water Bottle AUTOSEAL Lavender",
     "price": "$12.99",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DgFvmQeE4pP/",
     "ig_type": "reel",
     "date": "2026-11-23"
-  },
-  {
-    "asin": "B0G2BPGFRW",
-    "name": "Pets Alive Mommy Elephant & Baby Surprise (ZURU)",
-    "price": "$29.49",
-    "was_price": "$49.99",
-    "image": "images/B0G2BPGFRW.jpg",
-    "ig_url": "https://www.instagram.com/reel/DgDKuIRDFwl/",
-    "ig_type": "reel",
-    "date": "2026-11-22"
   }
 ]
