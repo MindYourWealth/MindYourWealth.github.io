@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "repo": "https://raw.githubusercontent.com/MindYourWealth/MindYourWealth.github.io/main",
   "products": [
     {
@@ -33042,7 +33042,7 @@
       "list_price": null,
       "code": null,
       "deal_note": null,
-      "image": null,
+      "image": "images/B092MXJFNS.jpg",
       "pinned": false,
       "pin_url": null,
       "date_added": "unknown",
@@ -33314,12 +33314,64 @@
       "price": null,
       "list_price": null,
       "code": null,
+      "deal_note": "35% coupon",
+      "image": "images/B07XTWWS9L.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "unknown",
+      "url": "https://www.amazon.com/dp/B07XTWWS9L?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0DR9MQYDW",
+      "name": "Connect 4 Frenzy Game Bounce Discs 4 The Win",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B0DR9MQYDW.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-13",
+      "url": "https://www.amazon.com/dp/B0DR9MQYDW?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B00S732WJE",
+      "name": "Guess Who Board Game with Classic Characters Winning Moves",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B00S732WJE.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-13",
+      "url": "https://www.amazon.com/dp/B00S732WJE?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0BNKL2816",
+      "name": "Keurig Advent Calendar Variety Pack Single Serve K-Cup Pods 24 Count",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B0BNKL2816.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-13",
+      "url": "https://www.amazon.com/dp/B0BNKL2816?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0F79PQHYY",
+      "name": "(OLLY Revive body wash 3.29 clip+S&S, held) / B0FMLMMZQT (Sony IER-EX15C 14.99 was 29.99, held) / B0CP32K1PP (HonestBaby",
+      "price": null,
+      "list_price": null,
+      "code": null,
       "deal_note": null,
       "image": null,
       "pinned": false,
       "pin_url": null,
       "date_added": "unknown",
-      "url": "https://www.amazon.com/dp/B07XTWWS9L?tag=mindyourwealt-20"
+      "url": "https://www.amazon.com/dp/B0F79PQHYY?tag=mindyourwealt-20"
     }
   ]
 }
