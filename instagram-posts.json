@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0DJCK2CL7",
+    "name": "Pepsi Zero Sugar Wild Cherry & Cream Soda 12 fl oz Cans 12-Pack",
+    "price": "$4.65",
+    "was_price": null,
+    "image": "images/B0DJCK2CL7.jpg",
+    "ig_url": "https://www.instagram.com/reel/DhDijCsp242/",
+    "ig_type": "reel",
+    "date": "2026-12-17"
+  },
+  {
     "asin": "B0BNKL2816",
     "name": "Keurig Advent Calendar Variety Pack Single Serve K-Cup Pods 24 Count",
     "price": "$19.95",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/p/DgIU0vcDpwV/",
     "ig_type": "post",
     "date": "2026-11-24"
-  },
-  {
-    "asin": "B00T7PDB3C",
-    "name": "Mrs. Meyer's Clean Day Liquid Dish Soap, Honeysuckle Scent, 16 fl oz",
-    "price": "$1.94",
-    "was_price": "$3.87",
-    "image": "images/B00T7PDB3C.jpg",
-    "ig_url": "https://www.instagram.com/reel/DgFvmQeE4pP/",
-    "ig_type": "reel",
-    "date": "2026-11-23"
   }
 ]
