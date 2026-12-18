@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "repo": "https://raw.githubusercontent.com/MindYourWealth/MindYourWealth.github.io/main",
   "products": [
     {
@@ -33627,11 +33627,50 @@
       "list_price": null,
       "code": null,
       "deal_note": null,
-      "image": null,
+      "image": "images/B0DJCK2CL7.jpg",
       "pinned": false,
       "pin_url": null,
       "date_added": "unknown",
       "url": "https://www.amazon.com/dp/B0DJCK2CL7?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B078SZHZ82",
+      "name": "(Del Monte green beans 12pk 8.39 clip+S&S, held) / B0BZWZ864N (Cholula salsa 6pk 12.34 clip+S&S, held) / B0GJ6W7X9B (Fin",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B078SZHZ82.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "unknown",
+      "url": "https://www.amazon.com/dp/B078SZHZ82?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0BZWZ864N",
+      "name": "(Cholula salsa 6pk 12.34 clip+S&S, held - 15:24 run X 403 bot wall) / B078SZHZ82 (Del Monte green beans 12pk 8.39 clip+S",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B0BZWZ864N.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "unknown",
+      "url": "https://www.amazon.com/dp/B0BZWZ864N?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0CP86WCK1",
+      "name": "(Diaper Genie Jumbo+ refill 1080ct 6.54 reg 19.99 clip+S&S glitchdeals Dec 17 19:28 EST, held - 00:24 run X 403 bot wall",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B0CP86WCK1.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "unknown",
+      "url": "https://www.amazon.com/dp/B0CP86WCK1?tag=mindyourwealt-20"
     }
   ]
 }
