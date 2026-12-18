@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0CHLD9ZKL",
+    "name": "KIND Strawberry Sunflower Seed Snack Bars 12 Count",
+    "price": "$6.77",
+    "was_price": "$13.17",
+    "image": "images/B0CHLD9ZKL.jpg",
+    "ig_url": "https://www.instagram.com/reel/DhGIJ7pz9CA/",
+    "ig_type": "reel",
+    "date": "2026-12-18"
+  },
+  {
     "asin": "B0DJCK2CL7",
     "name": "Pepsi Zero Sugar Wild Cherry & Cream Soda 12 fl oz Cans 12-Pack",
     "price": "$4.65",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DgK5BPnzVH7/",
     "ig_type": "reel",
     "date": "2026-11-25"
-  },
-  {
-    "asin": "B003VPTA2U",
-    "name": "IT Cosmetics Brow Power Pencil, Universal Taupe",
-    "price": "$11.70",
-    "was_price": "$26.00",
-    "image": "images/B003VPTA2U.jpg",
-    "ig_url": "https://www.instagram.com/p/DgIU0vcDpwV/",
-    "ig_type": "post",
-    "date": "2026-11-24"
   }
 ]
