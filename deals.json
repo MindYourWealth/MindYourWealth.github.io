@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "repo": "https://raw.githubusercontent.com/MindYourWealth/MindYourWealth.github.io/main",
   "products": [
     {
@@ -33671,6 +33671,71 @@
       "pin_url": null,
       "date_added": "unknown",
       "url": "https://www.amazon.com/dp/B0CP86WCK1?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B00NR1YQKO",
+      "name": "Neutrogena Oil-Free Acne Moisturizer Pink Grapefruit 4 fl oz",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": "coupon",
+      "image": null,
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-19",
+      "url": "https://www.amazon.com/dp/B00NR1YQKO?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B08MFWB9DY",
+      "name": "Listerine Cool Mint Antiseptic Mouthwash 1L 2-Pack",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": null,
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-19",
+      "url": "https://www.amazon.com/dp/B08MFWB9DY?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B07C8T3GTB",
+      "name": "CHIPS AHOY! Chewy Chocolate Chip Cookies with Reese's Peanut Butter Cups Family Size 14.25 oz",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": null,
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-19",
+      "url": "https://www.amazon.com/dp/B07C8T3GTB?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0HFP2Y1BH",
+      "name": "Vaseline Jelly Lip Therapy Holiday Set Special Holiday Flavors 5-Pack",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": "coupon",
+      "image": "images/B0HFP2Y1BH.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-19",
+      "url": "https://www.amazon.com/dp/B0HFP2Y1BH?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B098BL22P5",
+      "name": "(Swoon Peach Tea 12pk 8.xx reg 22.99 clip+S&S glitchdeals Dec 19, held) / B0061GLELG (Nature's Bounty Gentle Iron 90ct 2",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": null,
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "unknown",
+      "url": "https://www.amazon.com/dp/B098BL22P5?tag=mindyourwealt-20"
     }
   ]
 }
