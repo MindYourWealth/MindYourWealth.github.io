@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0BX2TZZWG",
+    "name": "Tree Hut Vanilla Shea Sugar Scrub 18 oz",
+    "price": "$7.99",
+    "was_price": "$11.99",
+    "image": "images/B0BX2TZZWG.jpg",
+    "ig_url": "https://www.instagram.com/reel/DhIsJFDOW9D/",
+    "ig_type": "reel",
+    "date": "2026-12-19"
+  },
+  {
     "asin": "B0CHLD9ZKL",
     "name": "KIND Strawberry Sunflower Seed Snack Bars 12 Count",
     "price": "$6.77",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DgNdxAMz059/",
     "ig_type": "reel",
     "date": "2026-11-26"
-  },
-  {
-    "asin": "B0G27P2LGS",
-    "name": "Native Scalp Detox Shampoo and Conditioner, Eucalyptus & Mint, 2-Pack",
-    "price": "$13.15",
-    "was_price": "$25.99",
-    "image": "images/B0G27P2LGS.jpg",
-    "ig_url": "https://www.instagram.com/reel/DgK5BPnzVH7/",
-    "ig_type": "reel",
-    "date": "2026-11-25"
   }
 ]
