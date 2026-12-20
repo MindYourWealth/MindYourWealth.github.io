@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0FLLM4GBC",
+    "name": "Arlo Essential Indoor Pan Tilt Security Camera 2K Wired 1-Cam",
+    "price": "$14.99",
+    "was_price": "$49.99",
+    "image": "images/B0FLLM4GBC.jpg",
+    "ig_url": "https://www.instagram.com/p/DhLQz5sDCP-/",
+    "ig_type": "post",
+    "date": "2026-12-20"
+  },
+  {
     "asin": "B0BX2TZZWG",
     "name": "Tree Hut Vanilla Shea Sugar Scrub 18 oz",
     "price": "$7.99",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DgQCoOGOLs-/",
     "ig_type": "reel",
     "date": "2026-11-27"
-  },
-  {
-    "asin": "B0898YWTXV",
-    "name": "Goldfish Crackers Say Cheeeese Variety Pack, 20 Ct",
-    "price": "$6.66",
-    "was_price": "$8.76",
-    "image": "images/B0898YWTXV.jpg",
-    "ig_url": "https://www.instagram.com/reel/DgNdxAMz059/",
-    "ig_type": "reel",
-    "date": "2026-11-26"
   }
 ]
