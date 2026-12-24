@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B01IMEJV5U",
+    "name": "OGX Extra Creamy + Coconut Miracle Oil Moisture Body Wash 19.5 fl oz",
+    "price": "$6.07",
+    "was_price": "$10.36",
+    "image": "images/B01IMEJV5U.jpg",
+    "ig_url": "https://www.instagram.com/p/DhVkNazDqRS/",
+    "ig_type": "post",
+    "date": "2026-12-24"
+  },
+  {
     "asin": "B0C7LTPXBV",
     "name": "TULA Skin Care Spresso Energizing Eye Balm Gold Glow 0.35oz",
     "price": "$26.60",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DgiEJxwz79Q/",
     "ig_type": "reel",
     "date": "2026-12-04"
-  },
-  {
-    "asin": "B00NJ1OBYS",
-    "name": "Freeman Facial Love To Mask Variety Pack, 14-Piece (12 masks + headband + buffer)",
-    "price": "$6.82",
-    "was_price": "$18.59",
-    "image": "images/B00NJ1OBYS.jpg",
-    "ig_url": "https://www.instagram.com/reel/DgffXvAumwC/",
-    "ig_type": "reel",
-    "date": "2026-12-03"
   }
 ]
