@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B00GB85JR4",
+    "name": "NatureWise Vitamin D3 5000 IU 360 Mini Softgels",
+    "price": "$12.05",
+    "was_price": "$14.99",
+    "image": "images/B00GB85JR4.jpg",
+    "ig_url": "https://www.instagram.com/p/DhYI0P5k-Ti/",
+    "ig_type": "post",
+    "date": "2026-12-25"
+  },
+  {
     "asin": "B01IMEJV5U",
     "name": "OGX Extra Creamy + Coconut Miracle Oil Moisture Body Wash 19.5 fl oz",
     "price": "$6.07",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/Dgxg3BTOIAy/",
     "ig_type": "reel",
     "date": "2026-12-10"
-  },
-  {
-    "asin": "B0D896J17K",
-    "name": "tarte Maracuja Juicy Plumping Lip Oil (full size)",
-    "price": "$10",
-    "was_price": "$27",
-    "image": "images/B0D896J17K.jpg",
-    "ig_url": "https://www.instagram.com/reel/DgiEJxwz79Q/",
-    "ig_type": "reel",
-    "date": "2026-12-04"
   }
 ]
