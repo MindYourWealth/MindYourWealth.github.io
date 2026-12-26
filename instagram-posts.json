@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0CJ5RFWBS",
+    "name": "S'well Stainless Steel Water Bottle 17oz Ocean Marble",
+    "price": "$10.00",
+    "was_price": "$24.50",
+    "image": "images/B0CJ5RFWBS.jpg",
+    "ig_url": "https://www.instagram.com/p/DhatnzljnsA/",
+    "ig_type": "post",
+    "date": "2026-12-26"
+  },
+  {
     "asin": "B00GB85JR4",
     "name": "NatureWise Vitamin D3 5000 IU 360 Mini Softgels",
     "price": "$12.05",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/Dg0FpobO3Vr/",
     "ig_type": "reel",
     "date": "2026-12-11"
-  },
-  {
-    "asin": "B0BB3CVYQ2",
-    "name": "Seventh Generation Dishwasher Detergent Packs Free & Clear 45 count",
-    "price": "$14.89",
-    "was_price": "$18.54",
-    "image": "images/B0BB3CVYQ2.jpg",
-    "ig_url": "https://www.instagram.com/reel/Dgxg3BTOIAy/",
-    "ig_type": "reel",
-    "date": "2026-12-10"
   }
 ]
