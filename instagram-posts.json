@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0H85JYTQW",
+    "name": "LAURA GELLER The Delectables 14-Well Baked Eyeshadow Palette Hearthside Hues",
+    "price": "$14.99",
+    "was_price": "$56.00",
+    "image": "images/B0H85JYTQW.jpg",
+    "ig_url": "https://www.instagram.com/p/DhdSaI_E5sg/",
+    "ig_type": "post",
+    "date": "2026-12-27"
+  },
+  {
     "asin": "B0CJ5RFWBS",
     "name": "S'well Stainless Steel Water Bottle 17oz Ocean Marble",
     "price": "$10.00",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/Dg2qdTFOXLt/",
     "ig_type": "reel",
     "date": "2026-12-12"
-  },
-  {
-    "asin": "B0HMFLDWTT",
-    "name": "Blink Mini 2K+ Plug-in Home & Pet Indoor Security Camera 2 cameras White",
-    "price": "$19.99",
-    "was_price": "$79.98",
-    "image": "images/B0HMFLDWTT.jpg",
-    "ig_url": "https://www.instagram.com/reel/Dg0FpobO3Vr/",
-    "ig_type": "reel",
-    "date": "2026-12-11"
   }
 ]
