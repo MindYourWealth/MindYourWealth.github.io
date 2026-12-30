@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B00XWP91KA",
+    "name": "Rayovac High Energy AA Batteries 48 Pack",
+    "price": "$9.17",
+    "was_price": "$18.98",
+    "image": "images/B00XWP91KA.jpg",
+    "ig_url": "https://www.instagram.com/p/DhlAyf5D-Vc/",
+    "ig_type": "post",
+    "date": "2026-12-30"
+  },
+  {
     "asin": "B01B0489N4",
     "name": "Lance Assorted Sandwich Crackers 36 Count Variety Pack",
     "price": "$12.34",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DhDijCsp242/",
     "ig_type": "reel",
     "date": "2026-12-17"
-  },
-  {
-    "asin": "B0BNKL2816",
-    "name": "Keurig Advent Calendar Variety Pack Single Serve K-Cup Pods 24 Count",
-    "price": "$19.95",
-    "was_price": "$32.95",
-    "image": "images/B0BNKL2816.jpg",
-    "ig_url": "https://www.instagram.com/reel/DhBHW5Ku2sD/",
-    "ig_type": "reel",
-    "date": "2026-12-16"
   }
 ]
