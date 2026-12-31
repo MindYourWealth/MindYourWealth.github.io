@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "repo": "https://raw.githubusercontent.com/MindYourWealth/MindYourWealth.github.io/main",
   "products": [
     {
@@ -28466,7 +28466,7 @@
       "list_price": null,
       "code": null,
       "deal_note": null,
-      "image": null,
+      "image": "images/B0CX4RLCXW.jpg",
       "pinned": false,
       "pin_url": null,
       "date_added": "2026-11-22",
@@ -35738,6 +35738,58 @@
       "pin_url": null,
       "date_added": "unknown",
       "url": "https://www.amazon.com/dp/B00T7R7HQC?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0HGGSVBVJ",
+      "name": "Maybelline Lash Sensational Sky High Mascara Limited Edition Silver Chrome",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B0HGGSVBVJ.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-31",
+      "url": "https://www.amazon.com/dp/B0HGGSVBVJ?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0C3WT736B",
+      "name": "Hanes Men's EcoSmart Fleece Crewneck Sweatshirt",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B0C3WT736B.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-31",
+      "url": "https://www.amazon.com/dp/B0C3WT736B?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B09BZ4NV2R",
+      "name": "(Real Perfection makeup brush 16pc 9.99 was 19.99 checkeddeals Dec 30 19:27 EST, held) / B00T7R7HQC (Greenies dental tre",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": null,
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "unknown",
+      "url": "https://www.amazon.com/dp/B09BZ4NV2R?tag=mindyourwealt-20"
+    },
+    {
+      "asin": "B0D6SX8VLQ",
+      "name": "Amazon Echo Dot Max Graphite (newest model, Alexa speaker + smart home hub)",
+      "price": null,
+      "list_price": null,
+      "code": null,
+      "deal_note": null,
+      "image": "images/B0D6SX8VLQ.jpg",
+      "pinned": false,
+      "pin_url": null,
+      "date_added": "2026-12-31",
+      "url": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=mindyourwealt-20"
     }
   ]
 }
