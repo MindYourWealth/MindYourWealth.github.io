@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0D6SX8VLQ",
+    "name": "Amazon Echo Dot Max Graphite (newest model, Alexa speaker + smart home hub)",
+    "price": "$49.99",
+    "was_price": "$119.99",
+    "image": "images/B0D6SX8VLQ.jpg",
+    "ig_url": "https://www.instagram.com/p/Dhnlk4HDhTb/",
+    "ig_type": "post",
+    "date": "2026-12-31"
+  },
+  {
     "asin": "B00XWP91KA",
     "name": "Rayovac High Energy AA Batteries 48 Pack",
     "price": "$9.17",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DhGIJ7pz9CA/",
     "ig_type": "reel",
     "date": "2026-12-18"
-  },
-  {
-    "asin": "B0DJCK2CL7",
-    "name": "Pepsi Zero Sugar Wild Cherry & Cream Soda 12 fl oz Cans 12-Pack",
-    "price": "$4.65",
-    "was_price": null,
-    "image": "images/B0DJCK2CL7.jpg",
-    "ig_url": "https://www.instagram.com/reel/DhDijCsp242/",
-    "ig_type": "reel",
-    "date": "2026-12-17"
   }
 ]
