@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B00HNSSPHC",
+    "name": "Neutrogena Triple Age Repair Face Moisturizer SPF 25 1.7 oz",
+    "price": "$9.33",
+    "was_price": "$16.97",
+    "image": "images/B00HNSSPHC.jpg",
+    "ig_url": "https://www.instagram.com/p/DhqKXeFDEcT/",
+    "ig_type": "post",
+    "date": "2027-01-01"
+  },
+  {
     "asin": "B0D6SX8VLQ",
     "name": "Amazon Echo Dot Max Graphite (newest model, Alexa speaker + smart home hub)",
     "price": "$49.99",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/reel/DhIsJFDOW9D/",
     "ig_type": "reel",
     "date": "2026-12-19"
-  },
-  {
-    "asin": "B0CHLD9ZKL",
-    "name": "KIND Strawberry Sunflower Seed Snack Bars 12 Count",
-    "price": "$6.77",
-    "was_price": "$13.17",
-    "image": "images/B0CHLD9ZKL.jpg",
-    "ig_url": "https://www.instagram.com/reel/DhGIJ7pz9CA/",
-    "ig_type": "reel",
-    "date": "2026-12-18"
   }
 ]
