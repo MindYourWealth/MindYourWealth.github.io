@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B014MHIKHQ",
+    "name": "M&M'S Peanut Chocolate Candy Movie Theater Box 3.1 oz (Pack of 12)",
+    "price": "$8.76",
+    "was_price": "$17.64",
+    "image": "images/B014MHIKHQ.jpg",
+    "ig_url": "https://www.instagram.com/p/DhsvLWqD-7d/",
+    "ig_type": "post",
+    "date": "2027-01-02"
+  },
+  {
     "asin": "B00HNSSPHC",
     "name": "Neutrogena Triple Age Repair Face Moisturizer SPF 25 1.7 oz",
     "price": "$9.33",
@@ -108,15 +118,5 @@
     "ig_url": "https://www.instagram.com/p/DhLQz5sDCP-/",
     "ig_type": "post",
     "date": "2026-12-20"
-  },
-  {
-    "asin": "B0BX2TZZWG",
-    "name": "Tree Hut Vanilla Shea Sugar Scrub 18 oz",
-    "price": "$7.99",
-    "was_price": "$11.99",
-    "image": "images/B0BX2TZZWG.jpg",
-    "ig_url": "https://www.instagram.com/reel/DhIsJFDOW9D/",
-    "ig_type": "reel",
-    "date": "2026-12-19"
   }
 ]
